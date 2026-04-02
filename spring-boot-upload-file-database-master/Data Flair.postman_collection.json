@@ -1,0 +1,332 @@
+{
+  "info": {
+    "_postman_id": "a1646930-5930-48fd-a98d-5bf6fc759109",
+    "name": "Data Flair",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "24831122"
+  },
+  "item": [
+    {
+      "name": "ReactiveProgramming",
+      "item": [
+        {
+          "name": "Save Person",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"name\": \"Ravi Kumar\",\r\n    \"email\": \"ravi@test.com\",\r\n    \"mobile\": \"987654320\",\r\n    \"city\": \"Mumbai\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8080/persons",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "persons"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get Person List",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:8080/persons",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "persons"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get book by ID",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:8080/books/1",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "books",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete Person",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "localhost:8080/persons/1",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "persons",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "File_Upload_Download",
+      "item": [
+        {
+          "name": "Upload Multiple Files",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "uuid": "d666af93-5b2f-4ac5-8485-bf2542538949",
+                  "src": [
+                    "/C:/Users/Lenovo/Downloads/Arpit-Java Developer_Trainer (1).pdf",
+                    "/C:/Users/Lenovo/Downloads/Arpit_NDA.pdf",
+                    "/C:/Users/Lenovo/Downloads/Arpit_MSA.pdf"
+                  ]
+                }
+              ]
+            },
+            "url": {
+              "raw": "localhost:8080/uploadmultiple",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "uploadmultiple"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Get files",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:8080/files",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "files"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Upload File",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "file",
+                  "type": "file",
+                  "uuid": "d666af93-5b2f-4ac5-8485-bf2542538949",
+                  "src": "/C:/Users/Lenovo/Downloads/Arpit-Java Developer_Trainer (1).pdf"
+                }
+              ]
+            },
+            "url": {
+              "raw": "localhost:8080/upload",
+              "host": [
+                "localhost"
+              ],
+              "port": "8080",
+              "path": [
+                "upload"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Authenticate",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"username\":\"arpit\",\r\n    \"password\":\"arpit@123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/authenticate",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "authenticate"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Register",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"username\":\"arpit\",\r\n    \"password\":\"arpit@123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Logout",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhcnBpdCIsImV4cCI6MTc3MzM5ODk3OCwiaWF0IjoxNzczMzgwOTc4fQ.QWEXCDpm_k60NBscNUU2mDmL6rwPhfymUmeLr8TrG6-soSgOc7m3LeSpTwMKZUITs0Z-rc4gZpU3T5Yhl4CmfA"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8080/logout",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "logout"
+          ]
+        },
+        "description": "Generated from cURL: curl -X POST http://localhost:8080/logout \\\r\n-H \"Authorization: Bearer YOUR_JWT_TOKEN\""
+      },
+      "response": []
+    },
+    {
+      "name": "Hello",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJhcnBpdCIsImV4cCI6MTc3MzUxNjUzNSwiaWF0IjoxNzczNDk4NTM1fQ.JvpR4pvTf66UlyBnHkdjSCaM2QH7SbkZEKPm0OyDpFSW8oRnC24wVW5Oc8NE1NccVenpBngCs-1I8Lww1xYTBA",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/hello",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "hello"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
